@@ -1,0 +1,4 @@
+*.mht  -text
+*.mhtml -text
+*.pdf -text
+
